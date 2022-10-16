@@ -1,0 +1,15 @@
+Modern industrial societies requires low cost, reliable base load power, fuels where national security outcomes are put at risk. Australia also needs to protect / transition key export industries such as iron ore, alumina, coal, and natural gas. 
+
+Australia's energy options are:
+1. Continue to use fossil fuels;
+2. Transition to nuclear energy, combined with large scale ammonia (NH3) production; or
+3. Deindustrialise Australian society and destroy national security. 
+ 
+A global approach to reducing green house gas (GHG) emissions is required. Well meaning approaches, particularly those done in the wrong order will achieve nothing.
+1. [Australia's contribution to GHG is a rounding error](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Contribution-to-Global-GHG---a-rounding-error)
+2. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~30PJ-per-year)
+
+Australia thus needs to be able to produce ~5B BOE of energy, where approximately 70% is exportable. Energy needs to be in the form of a practical fuel mobile, base load and industrial energy consumption use cases. 
+
+
+
