@@ -1,4 +1,7 @@
-Modern industrial societies requires low cost, reliable base load power, fuels where national security outcomes are put at risk. Australia also needs to protect / transition key export industries such as iron ore, alumina, coal, and natural gas. 
+> "For a successful technology, reality must take precedence over public relations, for nature cannot be fooled." 
+> – Richard Feynman: Nobel Prize Winner
+
+Modern industrial societies requires low cost, reliable base load power, fuels where national security outcomes are put at risk. Economic security constraints, requires Australia also needs to protect / transition key export industries such as iron ore, alumina, coal, and natural gas. 
 
 Australia's energy options are:
 1. Continue to use fossil fuels;
