@@ -11,7 +11,7 @@ Australia's energy options are:
 A global approach to reducing green house gas (GHG) emissions is required. The current "net zero" strategy will achieve nothing other than weaken Australia. Why?
 1. [Australia's contribution to GHG is a rounding error](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Contribution-to-Global-GHG---a-rounding-error)
 2. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~30PJ-per-year)
-3. [Economic challenge of energy transition](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
+3. [Putting the fossil fuel industry out of business: The economic challenge of energy transition](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
 
 A credible contribution to GHG reduction would require Australia to produce:
 1. ~5B BOE of energy;
@@ -19,5 +19,11 @@ A credible contribution to GHG reduction would require Australia to produce:
 1. As practical fuel for mobile, base load and industrial energy consumption use cases; for
 1. $40US per BOE or less.
 
+Solution strategy is to produce ammonia via nuclear energy. 
+1. Ammonia, its production, and use as a fuel
+1. Industrial scale renewable technology to produce ammonia does not exist
+1. Modern nuclear
+1. An energy transition strategy for Australia
+1. Using nuclear to prepare Australia for the impacts of climate change
 
 
