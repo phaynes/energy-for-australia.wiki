@@ -13,7 +13,11 @@ A global approach to reducing green house gas (GHG) emissions is required. Well 
 2. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~30PJ-per-year)
 3. [Economic challenge of energy transition](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
 
-Australia thus needs to be able to produce ~5B BOE of energy, where approximately 70% is exportable. Energy needs to be in the form of a practical fuel for mobile, base load and industrial energy consumption use cases. A price point of approximately $40 per BOE needs to be achieved. 
+Australia thus needs to be able to produce:
+1. ~5B BOE of energy, where approximately 
+1. 70% is exportable. 
+1. In the form of a practical fuel for mobile, base load and industrial energy consumption use cases. 
+1. For $40US per BOE or less
 
 
 
