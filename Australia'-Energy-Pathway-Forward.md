@@ -12,6 +12,7 @@ A global approach to reducing green house gas (GHG) emissions is required. The c
 1. [Australia's contribution to GHG is a rounding error](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Contribution-to-Global-GHG---a-rounding-error)
 2. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~30PJ-per-year)
 3. [Putting the fossil fuel industry out of business: The economic challenge of energy transition](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
+4. Current GHG technology strategy / dogma cannot work or be resourced
 
 A credible contribution to GHG reduction would require Australia to produce:
 1. ~5B BOE of energy;
