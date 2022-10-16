@@ -17,7 +17,7 @@ A global approach to reducing green house gas (GHG) emissions is required. The c
 A credible contribution to GHG reduction would require Australia to produce:
 1. ~5B BOE of energy;
 1. 70% which is exportable;
-1. As practical fuel for mobile, base load and industrial energy consumption use cases; for
+1. As practical fuel for transport, base load and industrial energy consumption use cases; for
 1. $40US per BOE or less.
 
 Solution strategy is to produce ammonia via nuclear energy. 
