@@ -5,4 +5,5 @@
 
 ![Australia's Energy Balance](https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/australia-energy-balance.png)
 
-![Australian Energy Consumption by Category(https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/australia-energy-consumption-by-category.png)
+![Australian Energy Consumption by Category](https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/australia-energy-consumption-by-category.png)
+
