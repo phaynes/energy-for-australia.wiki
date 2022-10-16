@@ -24,7 +24,7 @@ Solution strategy is to produce ammonia via nuclear energy.
 1. Ammonia, its production, and use as a fuel
 1. Industrial scale renewable technology to produce ammonia does not exist
 1. Modern nuclear
-1. An energy transition strategy for Australia
+1. A real energy transition strategy for Australia
 1. Using nuclear to prepare Australia for the impacts of climate change
 
 
