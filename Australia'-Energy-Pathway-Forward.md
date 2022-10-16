@@ -8,7 +8,7 @@ Australia's energy options are:
 2. Transition to nuclear energy, combined with large scale ammonia (NH3) production; or
 3. Deindustrialise Australian society and destroy national security. 
  
-A global approach to reducing green house gas (GHG) emissions is required. The current "net zero" strategy will achieve nothing other than weaken Australia. Why?
+A global approach to reducing green house gas (GHG) emissions is required. The current "net zero" strategy is a complete folly and will achieve nothing other than weaken Australia. Why?
 1. [Australia's contribution to GHG is a rounding error](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Contribution-to-Global-GHG---a-rounding-error)
 2. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~30PJ-per-year)
 3. [Putting the fossil fuel industry out of business: The economic challenge of energy transition](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
