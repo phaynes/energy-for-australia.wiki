@@ -20,7 +20,7 @@ A credible contribution to GHG reduction would require Australia to produce:
 1. As practical fuel for transport, base load and industrial energy consumption use cases; for
 1. $40US per BOE or less.
 
-Solution strategy is to produce ammonia via nuclear energy. 
+Solution strategy is to produce ammonia as a direct replacement for fossil fuels via nuclear energy. 
 1. Ammonia, its production, and use as a fuel
 1. Industrial scale renewable technology to produce ammonia does not exist
 1. Modern nuclear
