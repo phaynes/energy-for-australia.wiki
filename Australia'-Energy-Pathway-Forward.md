@@ -8,7 +8,7 @@ Australia's energy options are:
 1. Deindustrialise Australia and risking sovereignty;
 1. Transition to nuclear energy, combined with large scale ammonia (NH3) production.
 
-To practically address green house gas (GHG) emissions a global approach is required. is folly and can only weaken Australia. Why?
+To practically address green house gas (GHG) emissions a global approach is required. Why?
 1. [Australia's contribution to GHG is a rounding error](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Contribution-to-Global-GHG---a-rounding-error)
 1. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~5B-Barrel-of-Oil-Equivalent-(BOE)-per-year)
 1. [The economic challenge of energy transition: Put the fossil fuel industry out of business with a low cost alternative](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
