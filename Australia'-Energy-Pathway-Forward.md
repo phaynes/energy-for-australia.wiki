@@ -15,7 +15,7 @@ To practically address green house gas (GHG) emissions a global approach is requ
 
 Instead Australia has a "net zero" strategy / dogma that cannot work or be resourced. 
 
-A credible contribution to GHG reduction would require Australia to produce:
+For Australia to make a credible contribution to GHG reduction would require Australia to produce:
 1. ~5B BOE of base load energy or green fuel;
 1. 70% which is exportable;
 1. A practical fuel for transport, base load and industrial energy consumption use cases; at
@@ -27,6 +27,6 @@ Solution strategy is to produce ammonia as a direct replacement for fossil fuels
 1. Modern nuclear
 1. A feasible energy transition strategy for Australia
 
-Australians may also have to accept the reality that the world may not succeed in reducing GHG fast enough to prevent negative environmental consequences due to climate change. Nuclear can also be an important role in preparing Australia to mitigate the impacts of climate change.
+Australians may also have to accept the reality that the world may not succeed in preventing the negative environmental consequences of  climate change. Nuclear can also be an important role in preparing Australia to mitigate the impacts of climate change.
 
 
