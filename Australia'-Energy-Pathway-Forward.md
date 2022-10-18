@@ -25,7 +25,7 @@ Solution strategy is to produce ammonia as a direct replacement for fossil fuels
 1. Ammonia, its production, and use as a fuel
 1. Industrial scale renewable technology to produce ammonia does not exist
 1. Modern nuclear
-1. A feasible energy transition strategy for Australia
+1. A feasible energy transition strategy for Australia including selling Australian made reactors and nuclear fuel.
 
 Australians may also have to accept the reality that the world may not succeed in preventing the negative environmental consequences of  climate change. Nuclear can also be an important role in preparing Australia to mitigate the impacts of climate change.
 
