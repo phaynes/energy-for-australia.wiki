@@ -16,12 +16,12 @@ To practically address green house gas (GHG) emissions a global approach is requ
 Instead Australia has a "net zero" strategy / dogma that cannot work or be resourced. 
 
 A credible contribution to GHG reduction would require Australia to produce:
-1. ~5B BOE of energy;
+1. ~5B BOE of base load energy or green fuel;
 1. 70% which is exportable;
-1. As practical fuel for transport, base load and industrial energy consumption use cases; at
+1. A practical fuel for transport, base load and industrial energy consumption use cases; at
 1. $40US per BOE or less.
 
-Solution strategy is to produce ammonia as a direct replacement for fossil fuels via nuclear energy, as well as replacing existing fossil fuel usage with SMR nuclear technology. 
+Solution strategy is to produce ammonia as a direct replacement for fossil fuels via nuclear energy, as well as replacing existing fossil fuel usage with SMR nuclear technology for baseload power and industrial uses.
 1. Ammonia, its production, and use as a fuel
 1. Industrial scale renewable technology to produce ammonia does not exist
 1. Modern nuclear
