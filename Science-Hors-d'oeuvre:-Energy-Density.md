@@ -1,5 +1,9 @@
-Energy density is critical in transition as it affects the speed and cost of the process.
-The following 
+Energy density is critical when considering cost and speed of transition, since less energy dense solutions are more resource intensive.
+
+The following diagram show why pumped hydro with Snowy Hydro 2.0 and Queensland is so expensive.
 
 ![Chemical / physical energy density](https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/energy-density-chemistry.png)
+
+With nuclear energy the comparison is even more stark.
+
 ![Nuclear versus chemical energy density](https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/VCE-Uranium.jpg)
