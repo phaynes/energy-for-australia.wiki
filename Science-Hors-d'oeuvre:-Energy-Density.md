@@ -4,6 +4,6 @@ The following diagram show why pumped hydro with Snowy Hydro 2.0 and Queensland 
 
 ![Chemical / physical energy density](https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/energy-density-chemistry.png)
 
-With nuclear energy the comparison is even more stark.
+The comparison with nuclear energy is even more stark. Remember Australia needs to produce ~3.5B BOE equivalent.
 
 ![Nuclear versus chemical energy density](https://raw.githubusercontent.com/wiki/phaynes/energy-for-australia/img/VCE-Uranium.jpg)
