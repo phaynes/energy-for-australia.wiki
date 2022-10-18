@@ -10,7 +10,7 @@ Australia's energy options are:
 
 To practically address green house gas (GHG) emissions a global approach is required. is folly and can only weaken Australia. Why?
 1. [Australia's contribution to GHG is a rounding error](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Contribution-to-Global-GHG---a-rounding-error)
-1. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~30PJ-per-year)
+1. [Even Australia GHG challenge is significant](https://github.com/phaynes/energy-for-australia/wiki/Australia's-Energy-Challenge:---~5B-Barrel-of-Oil-Equivalent-(BOE)-per-year)
 1. [Putting the fossil fuel industry out of business: The economic challenge of energy transition](https://github.com/phaynes/energy-for-australia/wiki/Global-BOE-Price-Points)
 
 Instead Australia has a "net zero" strategy / dogma that cannot work or be resourced. 
