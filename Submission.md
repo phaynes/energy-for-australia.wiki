@@ -7,7 +7,7 @@ Now Australia has some of the world’s largest Uranium and Thorium deposits. Ad
 
 So how can Australia make a practical impact? Develop and use at scale fast reactors to produce nuclear and chemical fuels (i.e. NH3) at a price point that will put all the worlds fossil fuel industries out of business. 
 
-# Fast reactors: - Development and industrial use in Australia
+# Fast reactors: Development and industrial use in Australia
 # Production of chemical fuels with nuclear power
 # Bridging to a nuclear future with SMR technologies
 # Australia’s fast start transition to a nuclear-powered economy
